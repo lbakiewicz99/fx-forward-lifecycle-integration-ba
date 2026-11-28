@@ -15,6 +15,9 @@
               typeLanguage="http://www.w3.org/2001/XMLSchema"
               xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL http://www.omg.org/spec/BPMN/2.0/20100501/BPMN20.xsd"
               targetNamespace="http://www.boc-group.com">
+   <dataStore name="Operational lifecycle tracker"
+               id="_fd4faac9-0149-49fc-ad66-cfa3a0f48edd"
+               isUnlimited="false"/>
    <collaboration id="Collaboration_d47ec2e5-3451-4000-81a0-f53f156b79a6"
                    name="CSP-BPMN-L2-005 - Perform Accounting and NAV Review"
                    isClosed="false">
@@ -697,12 +700,140 @@
             <flowNodeRef>_ae726997-19ac-4c44-9266-f7df433a46dd</flowNodeRef>
          </lane>
       </laneSet>
+      <dataObjectReference id="dataObjectReference_3a17e0ec-e1b7-478e-a6e1-f1c9829be9ef"
+                            name="FAP adjustment processing result"
+                            dataObjectRef="_3a17e0ec-e1b7-478e-a6e1-f1c9829be9ef">
+         <documentation id="documentation_3a17e0ec-e1b7-478e-a6e1-f1c9829be9ef"><![CDATA[Traceability: CSP-PR-006; CSP-AC-005.
+ 
+Processing result made available by SYS-FAP following submission of an approved accounting adjustment. Provides the available posting status, references to resulting postings, and any rejection or processing-error information.
+ 
+Used together with the approved adjustment input and current accounting state to verify whether the intended adjustment was successfully applied. A processing response alone does not establish acceptance of the accounting and NAV outcome.]]></documentation>
+         <extensionElements>
+            <adonis:instance>
+               <adonis:attribute name="IDENTIFICATION_OF_CHANGES"
+                                  type="ENUM"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0"
+                                  lang-independent="v0">
+                  <adonis:value>No change</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="MONITORING"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="A_NEED_FOR_ACTION_CS"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="FONT_COLOUR"
+                                  type="INTEGER"
+                                  notebook="0"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>0</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="CAPACITY"
+                                  type="INTEGER"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>0</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="AUDITING"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:record name="A_ATTACHMENT_LIST_CS"/>
+               <adonis:record name="OPEN_QUESTIONS"/>
+            </adonis:instance>
+         </extensionElements>
+      </dataObjectReference>
       <dataObjectReference id="dataObjectReference_9a299a5a-dffc-4fd9-8758-9f9e8476ad9c"
                             name="Prepared journal or FAP adjustment input"
                             dataObjectRef="_9a299a5a-dffc-4fd9-8758-9f9e8476ad9c">
          <documentation id="documentation_9a299a5a-dffc-4fd9-8758-9f9e8476ad9c"><![CDATA[Traceability: CSP-PR-006; CSP-AC-003; CSP-AC-004.
  
 Manually prepared journal or FAP adjustment input awaiting independent review. Includes the trade reference, amount, currency, accounts, sign, accounting date, rationale, and supporting evidence. A corrected input is subject to renewed review before posting.]]></documentation>
+         <extensionElements>
+            <adonis:instance>
+               <adonis:attribute name="IDENTIFICATION_OF_CHANGES"
+                                  type="ENUM"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0"
+                                  lang-independent="v0">
+                  <adonis:value>No change</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="MONITORING"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="A_NEED_FOR_ACTION_CS"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="FONT_COLOUR"
+                                  type="INTEGER"
+                                  notebook="0"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>0</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="CAPACITY"
+                                  type="INTEGER"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>0</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="AUDITING"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:record name="A_ATTACHMENT_LIST_CS"/>
+               <adonis:record name="OPEN_QUESTIONS"/>
+            </adonis:instance>
+         </extensionElements>
+      </dataObjectReference>
+      <dataObjectReference id="dataObjectReference_a45862b8-6282-41a6-8226-aa969f529876"
+                            name="Accounting and NAV exception record"
+                            dataObjectRef="_a45862b8-6282-41a6-8226-aa969f529876">
+         <documentation id="documentation_a45862b8-6282-41a6-8226-aa969f529876"><![CDATA[Traceability: CSP-PR-006; CSP-PR-008; CSP-AC-002; CSP-AC-005; CSP-AC-006.
+ 
+Records the accounting or NAV issue under investigation, including the affected trade or population, exception classification, known accounting state, available supporting evidence, incestigation findings, and outstanding questions.
+ 
+Supports the decision to return the item to accounting or to document and escalate an unresolved exception. The record does not authorise posting or replace independent adjustment approval.]]></documentation>
          <extensionElements>
             <adonis:instance>
                <adonis:attribute name="IDENTIFICATION_OF_CHANGES"
@@ -884,6 +1015,70 @@ Journal or FAP adjustment input approved by a reviewer separate from the maker a
             </adonis:instance>
          </extensionElements>
       </dataObjectReference>
+      <dataStoreReference id="dataStoreReference_fd4faac9-0149-49fc-ad66-cfa3a0f48edd"
+                           name="Operational lifecycle tracker"
+                           dataStoreRef="_fd4faac9-0149-49fc-ad66-cfa3a0f48edd">
+         <documentation id="documentation_fd4faac9-0149-49fc-ad66-cfa3a0f48edd"><![CDATA[Traceability: CSP-PR-006; CSP-PR-008.
+ 
+Persistent operational record of lifecycle processing status and outstanding exception. For unresolved accounting or NAV exceptions, records the affected trade or population, current status, assigned owner, known or potential accounting and NAV impact, supporting evidence references, and required follow-up action.
+ 
+Updated when the unresolved exception is documented and escalated. A recorded escalation does not indicate successful accounting completion or acceptance of the NAV outcome.]]></documentation>
+         <extensionElements>
+            <adonis:instance>
+               <adonis:attribute name="IDENTIFICATION_OF_CHANGES"
+                                  type="ENUM"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0"
+                                  lang-independent="v0">
+                  <adonis:value>No change</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="MONITORING"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="A_NEED_FOR_ACTION_CS"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="FONT_COLOUR"
+                                  type="INTEGER"
+                                  notebook="0"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>0</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="CAPACITY"
+                                  type="INTEGER"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>0</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:attribute name="AUDITING"
+                                  type="BOOL"
+                                  notebook="1"
+                                  sourcelang=""
+                                  novalue="0">
+                  <adonis:value>false</adonis:value>
+                  <adonis:metavalue/>
+               </adonis:attribute>
+               <adonis:record name="A_ATTACHMENT_LIST_CS"/>
+               <adonis:record name="OPEN_QUESTIONS"/>
+            </adonis:instance>
+         </extensionElements>
+      </dataStoreReference>
       <intermediateCatchEvent name="NAV_OUTCOME_REVIEW" id="_0efeeac2-2f01-4e96-b57b-ae75edb6f6a8">
          <documentation id="documentation_0efeeac2-2f01-4e96-b57b-ae75edb6f6a8"><![CDATA[Traceability: CSP-PR-006; CSP-AC-005; CSP-AC-006.
  
@@ -2203,6 +2398,66 @@ Output: Documented and escalated exceptions with an assigned owner, supporting 
          </extensionElements>
          <incoming>_b0ba2c8a-4824-447a-bbda-3b6cbfae09d8</incoming>
          <outgoing>_036bbfd5-e3d2-4734-9ae5-673a78d9ef2a</outgoing>
+         <ioSpecification>
+            <dataInput id="dataInput_c5c5401b-7c60-478f-ad8d-6c4f72d0ac72"/>
+            <dataOutput id="dataOutput_68b6980e-20d4-41f6-ab9d-9778ebf3c2ca"/>
+            <inputSet>
+               <dataInputRefs>dataInput_c5c5401b-7c60-478f-ad8d-6c4f72d0ac72</dataInputRefs>
+            </inputSet>
+            <outputSet>
+               <dataOutputRefs>dataOutput_68b6980e-20d4-41f6-ab9d-9778ebf3c2ca</dataOutputRefs>
+            </outputSet>
+         </ioSpecification>
+         <dataInputAssociation id="_c5c5401b-7c60-478f-ad8d-6c4f72d0ac72">
+            <extensionElements>
+               <adonis:connector>
+                  <adonis:attribute name="DISPLAY_DENOMNIATION"
+                                     type="BOOL"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0">
+                     <adonis:value>false</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+                  <adonis:attribute name="REPRESENTATION_HAS_PROCESS"
+                                     type="ENUM"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0"
+                                     lang-independent="v0">
+                     <adonis:value>automatic</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+               </adonis:connector>
+            </extensionElements>
+            <sourceRef>dataObjectReference_a45862b8-6282-41a6-8226-aa969f529876</sourceRef>
+            <targetRef>dataInput_c5c5401b-7c60-478f-ad8d-6c4f72d0ac72</targetRef>
+         </dataInputAssociation>
+         <dataOutputAssociation id="_68b6980e-20d4-41f6-ab9d-9778ebf3c2ca">
+            <extensionElements>
+               <adonis:connector>
+                  <adonis:attribute name="DISPLAY_DENOMNIATION"
+                                     type="BOOL"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0">
+                     <adonis:value>false</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+                  <adonis:attribute name="REPRESENTATION_HAS_PROCESS"
+                                     type="ENUM"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0"
+                                     lang-independent="v0">
+                     <adonis:value>automatic</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+               </adonis:connector>
+            </extensionElements>
+            <sourceRef>dataOutput_68b6980e-20d4-41f6-ab9d-9778ebf3c2ca</sourceRef>
+            <targetRef>dataStoreReference_fd4faac9-0149-49fc-ad66-cfa3a0f48edd</targetRef>
+         </dataOutputAssociation>
       </manualTask>
       <exclusiveGateway name="Accounting adjustment successfully applied?"
                          id="_7348b879-6ac5-49e0-8732-936b4e0eaccc"
@@ -2655,6 +2910,38 @@ Output: Confirmed accounting state, or an identified accounting-processing exce
          </extensionElements>
          <incoming>_fe001414-1faf-400c-9372-1aabb21770ea</incoming>
          <outgoing>_c01d6a4a-81d8-43ce-86b2-9c6e9cbebf27</outgoing>
+         <ioSpecification>
+            <dataInput id="dataInput_449ec2c4-892d-4c17-b392-cc7c8c6f2b86"/>
+            <inputSet>
+               <dataInputRefs>dataInput_449ec2c4-892d-4c17-b392-cc7c8c6f2b86</dataInputRefs>
+            </inputSet>
+            <outputSet/>
+         </ioSpecification>
+         <dataInputAssociation id="_449ec2c4-892d-4c17-b392-cc7c8c6f2b86">
+            <extensionElements>
+               <adonis:connector>
+                  <adonis:attribute name="DISPLAY_DENOMNIATION"
+                                     type="BOOL"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0">
+                     <adonis:value>false</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+                  <adonis:attribute name="REPRESENTATION_HAS_PROCESS"
+                                     type="ENUM"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0"
+                                     lang-independent="v0">
+                     <adonis:value>automatic</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+               </adonis:connector>
+            </extensionElements>
+            <sourceRef>dataObjectReference_3a17e0ec-e1b7-478e-a6e1-f1c9829be9ef</sourceRef>
+            <targetRef>dataInput_449ec2c4-892d-4c17-b392-cc7c8c6f2b86</targetRef>
+         </dataInputAssociation>
       </manualTask>
       <task name="Post the approved accounting adjustment"
              id="_90cd16c7-37eb-4436-99e6-bbbf17cf72c0"
@@ -2848,10 +3135,13 @@ Output: Adjustment processing result and resulting accounting state, or an acco
          <outgoing>_fe001414-1faf-400c-9372-1aabb21770ea</outgoing>
          <ioSpecification>
             <dataInput id="dataInput_0c787448-eadf-451c-927f-527885ad84f5"/>
+            <dataOutput id="dataOutput_604dad7e-2c6a-47f4-bde9-1553130d4f91"/>
             <inputSet>
                <dataInputRefs>dataInput_0c787448-eadf-451c-927f-527885ad84f5</dataInputRefs>
             </inputSet>
-            <outputSet/>
+            <outputSet>
+               <dataOutputRefs>dataOutput_604dad7e-2c6a-47f4-bde9-1553130d4f91</dataOutputRefs>
+            </outputSet>
          </ioSpecification>
          <dataInputAssociation id="_0c787448-eadf-451c-927f-527885ad84f5">
             <extensionElements>
@@ -2878,6 +3168,31 @@ Output: Adjustment processing result and resulting accounting state, or an acco
             <sourceRef>dataObjectReference_f73d049c-99b0-414c-8fe6-0bb34be82ba9</sourceRef>
             <targetRef>dataInput_0c787448-eadf-451c-927f-527885ad84f5</targetRef>
          </dataInputAssociation>
+         <dataOutputAssociation id="_604dad7e-2c6a-47f4-bde9-1553130d4f91">
+            <extensionElements>
+               <adonis:connector>
+                  <adonis:attribute name="DISPLAY_DENOMNIATION"
+                                     type="BOOL"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0">
+                     <adonis:value>false</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+                  <adonis:attribute name="REPRESENTATION_HAS_PROCESS"
+                                     type="ENUM"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0"
+                                     lang-independent="v0">
+                     <adonis:value>automatic</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+               </adonis:connector>
+            </extensionElements>
+            <sourceRef>dataOutput_604dad7e-2c6a-47f4-bde9-1553130d4f91</sourceRef>
+            <targetRef>dataObjectReference_3a17e0ec-e1b7-478e-a6e1-f1c9829be9ef</targetRef>
+         </dataOutputAssociation>
       </task>
       <manualTask name="Prepare the controlled journal or FAP adjustment input"
                    id="_a70f169e-1b95-4104-81df-dc469a278016"
@@ -3856,6 +4171,38 @@ Output: Investigation findings and sufficient evidence for reassessment, or an 
          <incoming>_684a7561-8210-4af8-b4d0-44246cb1d81e</incoming>
          <incoming>_b2ca0526-953f-43c4-99b4-c0a66af1bb7f</incoming>
          <outgoing>_ccbd194c-c87a-4128-9685-df5c02c53d22</outgoing>
+         <ioSpecification>
+            <dataOutput id="dataOutput_4170601e-2a49-4e00-8bea-77cbcb174ac2"/>
+            <inputSet/>
+            <outputSet>
+               <dataOutputRefs>dataOutput_4170601e-2a49-4e00-8bea-77cbcb174ac2</dataOutputRefs>
+            </outputSet>
+         </ioSpecification>
+         <dataOutputAssociation id="_4170601e-2a49-4e00-8bea-77cbcb174ac2">
+            <extensionElements>
+               <adonis:connector>
+                  <adonis:attribute name="DISPLAY_DENOMNIATION"
+                                     type="BOOL"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0">
+                     <adonis:value>false</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+                  <adonis:attribute name="REPRESENTATION_HAS_PROCESS"
+                                     type="ENUM"
+                                     notebook="1"
+                                     sourcelang=""
+                                     novalue="0"
+                                     lang-independent="v0">
+                     <adonis:value>automatic</adonis:value>
+                     <adonis:metavalue/>
+                  </adonis:attribute>
+               </adonis:connector>
+            </extensionElements>
+            <sourceRef>dataOutput_4170601e-2a49-4e00-8bea-77cbcb174ac2</sourceRef>
+            <targetRef>dataObjectReference_a45862b8-6282-41a6-8226-aa969f529876</targetRef>
+         </dataOutputAssociation>
       </manualTask>
       <intermediateThrowEvent name="INVESTIGATE_EXCEPTION" id="_d9e6f0e0-b053-4ab7-bfc5-914d57ae57ad">
          <extensionElements>
@@ -5847,8 +6194,12 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
             </adonis:connector>
          </extensionElements>
       </sequenceFlow>
+      <dataObject name="FAP adjustment processing result"
+                   id="_3a17e0ec-e1b7-478e-a6e1-f1c9829be9ef"/>
       <dataObject name="Prepared journal or FAP adjustment input"
                    id="_9a299a5a-dffc-4fd9-8758-9f9e8476ad9c"/>
+      <dataObject name="Accounting and NAV exception record"
+                   id="_a45862b8-6282-41a6-8226-aa969f529876"/>
       <dataObject name="Accounting adjustment requirement"
                    id="_b0dd7de5-da23-4e29-a5ed-13f2c0cfca1d"/>
       <dataObject name="Approved journal or FAP adjustment input"
@@ -5957,15 +6308,15 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
          <bpmndi:BPMNShape bpmnElement="_fdd85abc-6358-4710-8b6b-984463680abf"
                             isMarkerVisible="true"
                             id="BPMN_Shape_fdd85abc-6358-4710-8b6b-984463680abf">
-            <omgdc:Bounds width="56" height="56" x="1127" y="710"/>
+            <omgdc:Bounds width="56" height="56" x="1127" y="843"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="_7222356b-371f-4585-8679-f47fed809aa3"
                             id="BPMN_Shape_7222356b-371f-4585-8679-f47fed809aa3">
-            <omgdc:Bounds height="76" width="151" x="1250" y="700"/>
+            <omgdc:Bounds height="76" width="151" x="1307" y="700"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="_e5b9685d-a627-48a5-b505-90b94a75698b"
                             id="BPMN_Shape_e5b9685d-a627-48a5-b505-90b94a75698b">
-            <omgdc:Bounds width="56" height="56" x="1449" y="710"/>
+            <omgdc:Bounds width="56" height="56" x="1525" y="710"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="_882a3746-df18-41cc-b21a-acbd4d083eb5"
                             id="BPMN_Shape_882a3746-df18-41cc-b21a-acbd4d083eb5">
@@ -5981,7 +6332,7 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="_4f6b1016-56a4-465e-99cb-aae886a87fd5"
                             id="BPMN_Shape_4f6b1016-56a4-465e-99cb-aae886a87fd5">
-            <omgdc:Bounds width="56" height="56" x="1297" y="843"/>
+            <omgdc:Bounds width="56" height="56" x="1373" y="843"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="_0f683f6f-9fa5-41a1-ba9e-59d7c96ec55a"
                             id="BPMN_Shape_0f683f6f-9fa5-41a1-ba9e-59d7c96ec55a">
@@ -5999,12 +6350,24 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
                             id="BPMN_Shape_f73d049c-99b0-414c-8fe6-0bb34be82ba9">
             <omgdc:Bounds width="48" height="56" x="1604" y="1335"/>
          </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="dataObjectReference_3a17e0ec-e1b7-478e-a6e1-f1c9829be9ef"
+                            id="BPMN_Shape_3a17e0ec-e1b7-478e-a6e1-f1c9829be9ef">
+            <omgdc:Bounds width="48" height="56" x="2097" y="1222"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="dataObjectReference_a45862b8-6282-41a6-8226-aa969f529876"
+                            id="BPMN_Shape_a45862b8-6282-41a6-8226-aa969f529876">
+            <omgdc:Bounds width="48" height="56" x="1074" y="691"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="dataStoreReference_fd4faac9-0149-49fc-ad66-cfa3a0f48edd"
+                            id="BPMN_Shape_fd4faac9-0149-49fc-ad66-cfa3a0f48edd">
+            <omgdc:Bounds width="48" height="56" x="1358" y="540"/>
+         </bpmndi:BPMNShape>
          <bpmndi:BPMNEdge id="BPMN_Edge_036bbfd5-e3d2-4734-9ae5-673a78d9ef2a"
                            bpmnElement="_036bbfd5-e3d2-4734-9ae5-673a78d9ef2a">
-            <omgdi:waypoint x="1406" y="738"/>
-            <omgdi:waypoint x="1447" y="738"/>
+            <omgdi:waypoint x="1463" y="738"/>
+            <omgdi:waypoint x="1523" y="738"/>
             <bpmndi:BPMNLabel>
-               <omgdc:Bounds x="1426" y="738" width="60" height="40"/>
+               <omgdc:Bounds x="1492" y="738" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_07017a00-a76e-4533-be39-efe9f1db31ab"
@@ -6067,11 +6430,10 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_31dab2de-068c-4181-8267-d8cb2c64827a"
                            bpmnElement="_31dab2de-068c-4181-8267-d8cb2c64827a">
-            <omgdi:waypoint x="1155" y="829"/>
-            <omgdi:waypoint x="1155" y="871"/>
-            <omgdi:waypoint x="1293" y="871"/>
+            <omgdi:waypoint x="1187" y="871"/>
+            <omgdi:waypoint x="1369" y="871"/>
             <bpmndi:BPMNLabel>
-               <omgdc:Bounds x="1227" y="871" width="60" height="40"/>
+               <omgdc:Bounds x="1274" y="871" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_3b446228-341c-4959-a47d-053def32a3ec"
@@ -6081,6 +6443,22 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
             <omgdi:waypoint x="820" y="133"/>
             <bpmndi:BPMNLabel>
                <omgdc:Bounds x="757" y="234" width="60" height="40"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge id="BPMN_Edge_4170601e-2a49-4e00-8bea-77cbcb174ac2"
+                           bpmnElement="_4170601e-2a49-4e00-8bea-77cbcb174ac2">
+            <omgdi:waypoint x="1027" y="719"/>
+            <omgdi:waypoint x="1073" y="719"/>
+            <bpmndi:BPMNLabel>
+               <omgdc:Bounds x="1050" y="719" width="60" height="40"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge id="BPMN_Edge_449ec2c4-892d-4c17-b392-cc7c8c6f2b86"
+                           bpmnElement="_449ec2c4-892d-4c17-b392-cc7c8c6f2b86">
+            <omgdi:waypoint x="2121" y="1220"/>
+            <omgdi:waypoint x="2121" y="364"/>
+            <bpmndi:BPMNLabel>
+               <omgdc:Bounds x="2121" y="535" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_459be15e-e5d3-4a30-968c-8cf1df6fa6d8"
@@ -6133,12 +6511,29 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
                <omgdc:Bounds x="1704" y="221" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge id="BPMN_Edge_604dad7e-2c6a-47f4-bde9-1553130d4f91"
+                           bpmnElement="_604dad7e-2c6a-47f4-bde9-1553130d4f91">
+            <omgdi:waypoint x="1898" y="1363"/>
+            <omgdi:waypoint x="2121" y="1363"/>
+            <omgdi:waypoint x="2121" y="1339"/>
+            <bpmndi:BPMNLabel>
+               <omgdc:Bounds x="2121" y="1344" width="60" height="40"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_684a7561-8210-4af8-b4d0-44246cb1d81e"
                            bpmnElement="_684a7561-8210-4af8-b4d0-44246cb1d81e">
             <omgdi:waypoint x="947" y="602"/>
             <omgdi:waypoint x="947" y="695"/>
             <bpmndi:BPMNLabel>
                <omgdc:Bounds x="947" y="652" width="60" height="40"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge id="BPMN_Edge_68b6980e-20d4-41f6-ab9d-9778ebf3c2ca"
+                           bpmnElement="_68b6980e-20d4-41f6-ab9d-9778ebf3c2ca">
+            <omgdi:waypoint x="1382" y="695"/>
+            <omgdi:waypoint x="1382" y="644"/>
+            <bpmndi:BPMNLabel>
+               <omgdc:Bounds x="1382" y="654" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_78332c64-7627-4e55-8fcc-4a0b282d1b14"
@@ -6159,10 +6554,11 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_b0ba2c8a-4824-447a-bbda-3b6cbfae09d8"
                            bpmnElement="_b0ba2c8a-4824-447a-bbda-3b6cbfae09d8">
-            <omgdi:waypoint x="1187" y="738"/>
-            <omgdi:waypoint x="1245" y="738"/>
+            <omgdi:waypoint x="1155" y="839"/>
+            <omgdi:waypoint x="1155" y="757"/>
+            <omgdi:waypoint x="1302" y="757"/>
             <bpmndi:BPMNLabel>
-               <omgdc:Bounds x="1216" y="738" width="60" height="40"/>
+               <omgdc:Bounds x="1155" y="798" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_b2ca0526-953f-43c4-99b4-c0a66af1bb7f"
@@ -6189,12 +6585,21 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
                <omgdc:Bounds x="0" y="0" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge id="BPMN_Edge_c5c5401b-7c60-478f-ad8d-6c4f72d0ac72"
+                           bpmnElement="_c5c5401b-7c60-478f-ad8d-6c4f72d0ac72">
+            <omgdi:waypoint x="1123" y="719"/>
+            <omgdi:waypoint x="1302" y="719"/>
+            <bpmndi:BPMNLabel>
+               <omgdc:Bounds x="1266" y="719" width="60" height="40"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_ccbd194c-c87a-4128-9685-df5c02c53d22"
                            bpmnElement="_ccbd194c-c87a-4128-9685-df5c02c53d22">
-            <omgdi:waypoint x="1027" y="738"/>
-            <omgdi:waypoint x="1123" y="738"/>
+            <omgdi:waypoint x="947" y="781"/>
+            <omgdi:waypoint x="947" y="871"/>
+            <omgdi:waypoint x="1123" y="871"/>
             <bpmndi:BPMNLabel>
-               <omgdc:Bounds x="1104" y="738" width="60" height="40"/>
+               <omgdc:Bounds x="984" y="871" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_dffe3bdd-2e93-4404-9d45-28bf3ff87024"
@@ -6240,11 +6645,11 @@ No: The item cannot proceed to reassessment because the necessary evidence or c
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_fe001414-1faf-400c-9372-1aabb21770ea"
                            bpmnElement="_fe001414-1faf-400c-9372-1aabb21770ea">
-            <omgdi:waypoint x="1898" y="1363"/>
-            <omgdi:waypoint x="2139" y="1363"/>
-            <omgdi:waypoint x="2139" y="364"/>
+            <omgdi:waypoint x="1898" y="1382"/>
+            <omgdi:waypoint x="2196" y="1382"/>
+            <omgdi:waypoint x="2196" y="364"/>
             <bpmndi:BPMNLabel>
-               <omgdc:Bounds x="0" y="0" width="60" height="40"/>
+               <omgdc:Bounds x="2041" y="1382" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_ffc6860b-d2db-4781-96d2-d5fbc5ed61ad"
