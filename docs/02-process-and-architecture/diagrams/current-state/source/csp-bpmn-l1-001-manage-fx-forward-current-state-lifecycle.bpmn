@@ -4355,7 +4355,7 @@ Output: CSP-IO-001]]></documentation>
       <callActivity name="Perform Accounting and NAV Review"
                      id="_f8f071fb-6ff2-4d30-8ac9-a226c5cd14e5"
                      isForCompensation="false"
-                     calledElement="process_f8f071fb-6ff2-4d30-8ac9-a226c5cd14e5"
+                     calledElement="process_d47ec2e5-3451-4000-81a0-f53f156b79a6"
                      startQuantity="0">
          <documentation id="documentation_f8f071fb-6ff2-4d30-8ac9-a226c5cd14e5"><![CDATA[Target  model: CSP-BPMN-L2-005
 Source: CSP-PR-006; CSP-AC-001 to CSP-AC-006]]></documentation>
@@ -6829,9 +6829,9 @@ Source: CSP-PR-006; CSP-AC-001 to CSP-AC-006]]></documentation>
             <omgdc:Bounds width="56" height="56" x="1430" y="1189"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="_f8f071fb-6ff2-4d30-8ac9-a226c5cd14e5"
-                            isExpanded="true"
+                            isExpanded="false"
                             id="BPMN_Shape_f8f071fb-6ff2-4d30-8ac9-a226c5cd14e5">
-            <omgdc:Bounds height="76" width="151" x="1629" y="1255"/>
+            <omgdc:Bounds height="76" width="151" x="1630" y="1249"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="_50a3eacf-5ef2-4b7a-bf3b-02ea28c90ec1"
                             isExpanded="true"
@@ -7200,10 +7200,10 @@ Source: CSP-PR-006; CSP-AC-001 to CSP-AC-006]]></documentation>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_cd911c4c-d553-463a-b082-c9154337d17e"
                            bpmnElement="_cd911c4c-d553-463a-b082-c9154337d17e">
-            <omgdi:waypoint x="1704" y="1336"/>
+            <omgdi:waypoint x="1704" y="1330"/>
             <omgdi:waypoint x="1704" y="1538"/>
             <bpmndi:BPMNLabel>
-               <omgdc:Bounds x="1704" y="1390" width="60" height="40"/>
+               <omgdc:Bounds x="1704" y="1386" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_d2941488-eefb-4709-bc59-268ae7419ae1"
@@ -7226,9 +7226,9 @@ Source: CSP-PR-006; CSP-AC-001 to CSP-AC-006]]></documentation>
                            bpmnElement="_daedbfd8-ae7e-4562-8d18-24d3f52dd67e">
             <omgdi:waypoint x="1458" y="1249"/>
             <omgdi:waypoint x="1458" y="1287"/>
-            <omgdi:waypoint x="1624" y="1287"/>
+            <omgdi:waypoint x="1625" y="1287"/>
             <bpmndi:BPMNLabel>
-               <omgdc:Bounds x="1543" y="1287" width="60" height="40"/>
+               <omgdc:Bounds x="1544" y="1287" width="60" height="40"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge id="BPMN_Edge_eff533d3-7aa9-4eb1-aa56-b6e0d707e0ee"
